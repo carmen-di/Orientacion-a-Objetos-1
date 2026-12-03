@@ -1,0 +1,196 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="43o728I9i_HdQgMnuEYF">
+    <mxGraphModel dx="2973" dy="2540" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="CrIzP974atRqx68wlAew-1" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;i&gt;&amp;lt;&amp;lt;abstract&amp;gt;&amp;gt;&lt;/i&gt;&lt;/div&gt;&lt;i&gt;Envio&lt;/i&gt;" vertex="1">
+          <mxGeometry height="220" width="270" x="892.5" y="-60" as="geometry" />
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-2" parent="CrIzP974atRqx68wlAew-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="- fechaDespacho: LocalDate" vertex="1">
+          <mxGeometry height="30" width="270" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-3" parent="CrIzP974atRqx68wlAew-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="- origen: String" vertex="1">
+          <mxGeometry height="30" width="270" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-19" parent="CrIzP974atRqx68wlAew-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="- destino: String" vertex="1">
+          <mxGeometry height="30" width="270" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-20" parent="CrIzP974atRqx68wlAew-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="- peso: Real" vertex="1">
+          <mxGeometry height="30" width="270" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-61" edge="1" parent="CrIzP974atRqx68wlAew-1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;entryX=1.004;entryY=0.999;entryDx=0;entryDy=0;entryPerimeter=0;" target="CrIzP974atRqx68wlAew-20" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint y="150" as="sourcePoint" />
+            <mxPoint x="267.5" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-40" parent="CrIzP974atRqx68wlAew-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="+ &amp;lt;&amp;lt;create&amp;gt;&amp;gt; Envio(fechaDespacho: LocalDate, destino: String, orignen: String, peso: real)" vertex="1">
+          <mxGeometry height="40" width="270" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-54" parent="CrIzP974atRqx68wlAew-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="+&amp;nbsp;calcularCosto(): Real" vertex="1">
+          <mxGeometry height="30" width="270" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-4" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;i&gt;&amp;lt;&amp;lt;abstract&amp;gt;&amp;gt;&lt;/i&gt;&lt;/div&gt;&lt;i&gt;Cliente&lt;/i&gt;" vertex="1">
+          <mxGeometry height="230" width="230" x="34" y="-40" as="geometry" />
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-5" parent="CrIzP974atRqx68wlAew-4" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="- nombre: String" vertex="1">
+          <mxGeometry height="30" width="230" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-6" parent="CrIzP974atRqx68wlAew-4" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="- direccion: String" vertex="1">
+          <mxGeometry height="30" width="230" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-52" edge="1" parent="CrIzP974atRqx68wlAew-4" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint y="90" as="sourcePoint" />
+            <mxPoint x="230" y="90" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-39" parent="CrIzP974atRqx68wlAew-4" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="+ &amp;lt;&amp;lt;create&amp;gt;&amp;gt; Cliente(nombre: String, direccion: String)" vertex="1">
+          <mxGeometry height="40" width="230" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-48" parent="CrIzP974atRqx68wlAew-4" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="&amp;nbsp;+ agregarEnvio(e: Envio):" vertex="1">
+          <mxGeometry height="30" width="230" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-47" parent="CrIzP974atRqx68wlAew-4" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="+ montoAPagar(from: LocalDate, to: LocalDate): Real" vertex="1">
+          <mxGeometry height="40" width="230" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-49" parent="CrIzP974atRqx68wlAew-4" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="# getDescuento(): Real" vertex="1">
+          <mxGeometry height="30" width="230" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-7" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="EnvioInternacional" vertex="1">
+          <mxGeometry height="145" width="295" x="1240" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-8" parent="CrIzP974atRqx68wlAew-7" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="- entregaRapida: Boolean" vertex="1">
+          <mxGeometry height="30" width="295" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-60" edge="1" parent="CrIzP974atRqx68wlAew-7" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;entryX=0.997;entryY=1.01;entryDx=0;entryDy=0;entryPerimeter=0;" target="CrIzP974atRqx68wlAew-8" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint y="60" as="sourcePoint" />
+            <mxPoint x="290" y="60" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-46" parent="CrIzP974atRqx68wlAew-7" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="+ &amp;lt;&amp;lt;create&amp;gt;&amp;gt; EnvioInternacional(fechaDespacho: LocalDate, destino: String, orignen: String, peso: real, entregaRapida: Boolean)" vertex="1">
+          <mxGeometry height="55" width="295" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-57" parent="CrIzP974atRqx68wlAew-7" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="+&amp;nbsp;calcularCosto(): Real" vertex="1">
+          <mxGeometry height="30" width="295" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-11" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="EnvioInterurbano" vertex="1">
+          <mxGeometry height="145" width="295" x="880" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-12" parent="CrIzP974atRqx68wlAew-11" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="- distanciaKm: Real" vertex="1">
+          <mxGeometry height="30" width="295" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-59" edge="1" parent="CrIzP974atRqx68wlAew-11" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;entryX=0.998;entryY=-0.002;entryDx=0;entryDy=0;entryPerimeter=0;" target="CrIzP974atRqx68wlAew-44" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint y="60" as="sourcePoint" />
+            <mxPoint x="300" y="60" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-44" parent="CrIzP974atRqx68wlAew-11" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="+ &amp;lt;&amp;lt;create&amp;gt;&amp;gt; EnvioInterurbano(fechaDespacho: LocalDate, destino: String, orignen: String, peso: real, distanciaKm: Real)" vertex="1">
+          <mxGeometry height="55" width="295" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-56" parent="CrIzP974atRqx68wlAew-11" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="+&amp;nbsp;calcularCosto(): Real" vertex="1">
+          <mxGeometry height="30" width="295" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-15" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="EnvioLocal" vertex="1">
+          <mxGeometry height="145" width="295" x="520" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-16" parent="CrIzP974atRqx68wlAew-15" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="- entregaRapida: Boolean" vertex="1">
+          <mxGeometry height="30" width="295" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-58" edge="1" parent="CrIzP974atRqx68wlAew-15" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint y="60" as="sourcePoint" />
+            <mxPoint x="290" y="60" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-43" parent="CrIzP974atRqx68wlAew-15" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="+ &amp;lt;&amp;lt;create&amp;gt;&amp;gt; EnvioLocal(fechaDespacho: LocalDate, destino: String, orignen: String, peso: real, entregaRapida: Boolean)" vertex="1">
+          <mxGeometry height="55" width="295" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-55" parent="CrIzP974atRqx68wlAew-15" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="+&amp;nbsp;calcularCosto(): Real" vertex="1">
+          <mxGeometry height="30" width="295" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-21" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="PersonaFisica" vertex="1">
+          <mxGeometry height="135" width="220" x="-106" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-22" parent="CrIzP974atRqx68wlAew-21" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="- DNI: integer" vertex="1">
+          <mxGeometry height="30" width="220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-50" edge="1" parent="CrIzP974atRqx68wlAew-21" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint y="60" as="sourcePoint" />
+            <mxPoint x="220" y="60" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-41" parent="CrIzP974atRqx68wlAew-21" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="+ &amp;lt;&amp;lt;create&amp;gt;&amp;gt; PersonaFisica(nombre: String, direccion: String, DNI: integer)" vertex="1">
+          <mxGeometry height="45" width="220" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-24" parent="CrIzP974atRqx68wlAew-21" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="# getDescuento(): Real" vertex="1">
+          <mxGeometry height="30" width="220" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-25" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="ClienteCorporativo" vertex="1">
+          <mxGeometry height="135" width="220" x="194" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-26" parent="CrIzP974atRqx68wlAew-25" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="- CUIT: integer" vertex="1">
+          <mxGeometry height="30" width="220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-51" edge="1" parent="CrIzP974atRqx68wlAew-25" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint y="60" as="sourcePoint" />
+            <mxPoint x="220" y="60" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-42" parent="CrIzP974atRqx68wlAew-25" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="+ &amp;lt;&amp;lt;create&amp;gt;&amp;gt; PersonaFisica(nombre: String, direccion: String, CUIT: integer)" vertex="1">
+          <mxGeometry height="45" width="220" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-28" parent="CrIzP974atRqx68wlAew-25" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="# getDescuento(): Real" vertex="1">
+          <mxGeometry height="30" width="220" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-29" edge="1" parent="1" source="CrIzP974atRqx68wlAew-21" style="endArrow=block;html=1;rounded=0;defaultLabelBackgroundColor=page;endFill=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="CrIzP974atRqx68wlAew-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="4" y="260" as="sourcePoint" />
+            <mxPoint x="74" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-30" edge="1" parent="1" source="CrIzP974atRqx68wlAew-25" style="endArrow=block;html=1;rounded=0;defaultLabelBackgroundColor=page;endFill=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="284" y="280" as="sourcePoint" />
+            <mxPoint x="204" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-31" edge="1" parent="1" style="endArrow=block;html=1;rounded=0;defaultLabelBackgroundColor=page;entryX=0.128;entryY=1.028;entryDx=0;entryDy=0;entryPerimeter=0;endFill=0;" target="CrIzP974atRqx68wlAew-54" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="670" y="249.99999999999994" as="sourcePoint" />
+            <mxPoint x="789.56" y="134.70999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-32" edge="1" parent="1" source="CrIzP974atRqx68wlAew-11" style="endArrow=block;html=1;rounded=0;defaultLabelBackgroundColor=page;endFill=0;entryX=0.498;entryY=1.05;entryDx=0;entryDy=0;entryPerimeter=0;" target="CrIzP974atRqx68wlAew-54" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1027" y="250" as="sourcePoint" />
+            <mxPoint x="1027" y="132.82000000000016" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-34" edge="1" parent="1" source="CrIzP974atRqx68wlAew-7" style="endArrow=block;html=1;rounded=0;defaultLabelBackgroundColor=page;entryX=0.788;entryY=1.157;entryDx=0;entryDy=0;entryPerimeter=0;endFill=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1268.76" y="275.29" as="sourcePoint" />
+            <mxPoint x="1130.0000000000002" y="160.00000000000006" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-35" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=1;exitY=0.708;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="264" y="93.32000000000016" as="sourcePoint" />
+            <mxPoint x="890" y="95" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-36" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="envios 0..*" vertex="1">
+          <mxGeometry height="30" width="60" x="820" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="CrIzP974atRqx68wlAew-38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1" vertex="1">
+          <mxGeometry height="30" width="60" x="250" y="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
